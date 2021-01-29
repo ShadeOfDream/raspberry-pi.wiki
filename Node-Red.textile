@@ -12,7 +12,7 @@ NODE-RED
 A Node-RED node for a Raspberry Pi to use a SRF04 or SRF05 range finder
 "node-red-node-pisrf":https://flows.nodered.org/node/node-red-node-pisrf
 //Menu > Manage Palette > Install Tab > node-red-node-pisrf 
-
+node-red-dashboard -node-red-contrib-ui-artless-gauge
 Breadboard
 brown-black-red (gold) 1k resistor x2
 ultrasonic sensor
