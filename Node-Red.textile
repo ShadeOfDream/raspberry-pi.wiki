@@ -6,6 +6,7 @@ NODE-RED
 2. node-red-start
 //browser view 
 3. {raspberry_ip}:1880
+--------------------------------------------------------------------------
 
 A Node-RED node for a Raspberry Pi to use a SRF04 or SRF05 range finder
 "node-red-node-pisrf":https://flows.nodered.org/node/node-red-node-pisrf
