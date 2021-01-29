@@ -7,4 +7,5 @@ NODE-RED
 //browser view 
 3. {raspberry_ip}:1880
 
+A Node-RED node for a Raspberry Pi to use a SRF04 or SRF05 range finder
 //Menu > Manage Palette > Install Tab > node-red-node-pisrf 
