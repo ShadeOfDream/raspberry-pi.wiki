@@ -1,0 +1,1 @@
+![https://nodered.org/](https://nodered.org/images/platform-device.png)
